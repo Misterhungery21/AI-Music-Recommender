@@ -229,4 +229,4 @@ fma_small/
 songs/
 
 # Generated embeddings
-*.npys
+*.npy
