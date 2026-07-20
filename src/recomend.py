@@ -9,7 +9,7 @@ song_paths = np.load("song_paths.npy")
 
 
 # New song to search
-query_song = "songs/Sicko_Mode.mp3"
+query_song = "songs/XO.mp3"
 
 
 # Create embedding for new song
