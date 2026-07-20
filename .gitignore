@@ -223,3 +223,10 @@ songs/
 embeddings/
 models/
 outputs/
+
+# Music datasets
+fma_small/
+songs/
+
+# Generated embeddings
+*.npys
